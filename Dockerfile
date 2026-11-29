@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Imágenes base fijadas por versión y digest (A03): Dependabot las actualiza (ecosistema docker).
-FROM oven/bun:1.4.4-slim@sha256:1846adf22496bd711036aae8be147e57bdebbaea2e5264e3e0b5af1db187d9a4 AS bun
+FROM oven/bun:1.4.5-slim@sha256:b780593f3e10918cbdaec3d5a08d52224b9198069a65eb47812085c2ec007643 AS bun
 
 FROM node:24.22.2-trixie-slim@sha256:0820eaa85e07d0490446dd01d14707e17e6108a36988cf374899cd057eb3812d AS build
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
